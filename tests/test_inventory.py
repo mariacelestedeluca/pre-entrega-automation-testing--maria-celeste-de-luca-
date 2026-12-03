@@ -1,6 +1,9 @@
 from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
+import pytest
+from utils.reader import read_products_json
 
+@pytest.mark.parametrize("data",read_products_json())
 def test_inventory(driver):
     login_page = LoginPage(driver)
     inventory_page = InventoryPage(driver)
@@ -18,4 +21,3 @@ def test_inventory(driver):
 
     assert inventory_page.menu_visible()
     assert inventory_page.filtro_visible()
-    

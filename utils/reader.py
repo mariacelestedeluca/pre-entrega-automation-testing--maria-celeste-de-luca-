@@ -6,5 +6,6 @@ def read_users_csv():
         reader = csv.DictReader(file)
         return list(reader)
 
-data = read_users_csv()
-print(data[0])
+def read_products_json():
+    with open("data/products.json") as file:
+        return json.load(file)
