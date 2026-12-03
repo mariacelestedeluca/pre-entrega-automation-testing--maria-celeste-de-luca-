@@ -1,0 +1,6 @@
+2026-12-03 09:14:48,953 INFO Talento_Tech - Inicializando prueba de carrito
+2026-12-03 09:14:51,084 INFO Talento_Tech - Leyendo primer producto desde JSON
+2026-12-03 09:14:51,233 INFO Talento_Tech - Agregando producto desde JSON al carrito
+2026-12-03 09:14:51,265 INFO Talento_Tech - Prueba de contador de carrito validada
+2026-12-03 09:14:51,371 INFO Talento_Tech - Prueba del nombre del producto del carrito contra JSON validada
+2026-12-03 09:14:51,400 INFO Talento_Tech - Prueba del nombre del precio del carrito contra JSON validada

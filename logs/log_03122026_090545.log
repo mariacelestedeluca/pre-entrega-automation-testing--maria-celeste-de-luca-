@@ -1,0 +1,8 @@
+2026-12-03 09:06:00,305 INFO Talento_Tech - Inicializando prueba de inventario
+2026-12-03 09:06:00,306 INFO Talento_Tech - Ingresando a la pagina web
+2026-12-03 09:06:01,381 INFO Talento_Tech - Ingresando credenciales
+2026-12-03 09:06:01,703 INFO Talento_Tech - Productos de la pagina web capturados
+2026-12-03 09:06:01,703 INFO Talento_Tech - Prueba cantidad de productos validada 
+2026-12-03 09:06:01,756 INFO Talento_Tech - Prueba de la integridad de los productos validada
+2026-12-03 09:06:01,776 INFO Talento_Tech - Prueba de visibilidad del menu validada
+2026-12-03 09:06:01,793 INFO Talento_Tech - Prueba de visibilidad del filtro validada

@@ -25,5 +25,5 @@ def test_login(driver,data):
             assert error.is_displayed() 
             logger.info("Prueba de mensaje de error valida")  
     except Exception:
-        logger.exception("Error durante la prueba")
+        logger.exception("Error durante la prueba de login")
         raise
