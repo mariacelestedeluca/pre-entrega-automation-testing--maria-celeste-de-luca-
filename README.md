@@ -18,6 +18,7 @@ Proyecto de automatización de pruebas para el curso de Talento Tech. Automatiza
 pip install pytest 
 pip install pytest-html 
 pip install selenium
+pip install requests
 ```
 
 ## Ejecución de pruebas
@@ -28,7 +29,7 @@ Para correr todos los tests y generar el reporte HTML:
 pytest -v --html=reporte.html
 ```
 
-Al terminar se genera el archivo `reporte.html` con los resultados
+Al terminar se genera el archivo `reporte.html` con los resultados y log de toda la ejecución de los test.
 
 
 ## Casos de prueba

@@ -4,6 +4,7 @@ from pages.inventory_page import InventoryPage
 from pages.cart_page import CartPage
 
 from utils.reader import read_products_json
+from utils.logger import logger
 
 def test_cart(driver):
     login_page = LoginPage(driver)
@@ -12,7 +13,7 @@ def test_cart(driver):
 
     driver.get("https://www.saucedemo.com/")
     login_page.login("standard_user","secret_sauce")
-
+    logger.info("Inicializando prueba de carrito")
 
     producto = read_products_json()[0]
     inventory_page.agregar_producto(producto["nombre"])

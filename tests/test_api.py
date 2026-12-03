@@ -1,7 +1,9 @@
 import requests
+from utils.logger import logger
 
 def test_obtener_usuario(base_url,headers):
     url = f"{base_url}/users/2"
+    logger.info("Inicializando prueba de obtencion de usuario desde API")
 
     response = requests.get(url,headers=headers)
     #NIVEL 1 - STATUS CODE
