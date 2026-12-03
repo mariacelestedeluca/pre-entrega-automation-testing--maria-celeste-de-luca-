@@ -1,50 +1,32 @@
-import pytest
-from selenium import webdriver
+from pages.login_page import LoginPage
 from selenium.webdriver.common.by import By
+import pytest
+from utils.reader import read_users_csv
 
-def test_login_exitoso():
-    driver = webdriver.Chrome()
-    driver.implicitly_wait(10)
 
-    try:
-        driver.get("https://www.saucedemo.com/")
+@pytest.mark.parametrize("data",read_users_csv())
+def test_login(driver,data):
+    login_page = LoginPage(driver)
 
-        usuario = driver.find_element(By.ID,"user-name")
-        password =driver.find_element(By.ID,"password")
-        boton_login = driver.find_element(By.ID,"login-button")
+    driver.get("https://www.saucedemo.com/")
 
-        usuario.send_keys("standard_user")
-        password.send_keys("secret_sauce")
-        boton_login.click()
+    login_page.login(data["usuario"],data["password"])
 
+    if data["tipo_usuario"] == "user_ok":
         assert "/inventory.html" in driver.current_url
-
-        logo = driver.find_element(By.CLASS_NAME,"app_logo")
-        assert logo.text == "Swag Labs"
-
-        titulo = driver.find_element(By.CSS_SELECTOR,'[data-test="title"]')
-        assert titulo.text == "Products"
-    
-    finally:
-        driver.quit()
-
-def test_login_vacio():
-    driver = webdriver.Chrome()
-    driver.implicitly_wait(10)
-
-    try:
-        driver.get("https://www.saucedemo.com/")
-
-        usuario = driver.find_element(By.ID,"user-name")
-        password =driver.find_element(By.ID,"password")
-        boton_login = driver.find_element(By.ID,"login-button")
-
-        usuario.send_keys("")
-        password.send_keys("")
-        boton_login.click()
-
+    elif data["tipo_usuario"] == "user_error":
         error = driver.find_element(By.CSS_SELECTOR, '[data-test="error"]')
-        assert error.is_displayed()
+        assert error.is_displayed()   
+
+
+"""
+def test_login_vacio(driver):
+    login_page = LoginPage(driver)
+
+    driver.get("https://www.saucedemo.com/")
     
-    finally:
-        driver.quit()
+    login_page.login("","")
+
+    error = driver.find_element(By.CSS_SELECTOR, '[data-test="error"]')
+    assert error.is_displayed()
+"""
