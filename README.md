@@ -19,6 +19,9 @@ pip install pytest
 pip install pytest-html 
 pip install selenium
 pip install requests
+pip install pytest-check
+pip install pytest-rerunfailures
+pip install behave
 ```
 
 ## Ejecución de pruebas

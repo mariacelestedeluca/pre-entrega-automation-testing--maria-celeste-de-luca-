@@ -1,0 +1,59 @@
+2026-12-03 14:17:59,608 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:17:59,976 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:00,225 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:00,275 INFO Talento_Tech - Login exitoso
+2026-12-03 14:18:03,626 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:03,988 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:04,189 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:04,195 ERROR Talento_Tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\deluc\OneDrive\Escritorio\CURSOS\Automation QA\QA\preentrega\tests\test_login.py", line 21, in test_login
+    assert "/inventory.html" in driver.current_url
+AssertionError: assert '/inventory.html' in 'https://www.saucedemo.com/'
+ +  where 'https://www.saucedemo.com/' = <selenium.webdriver.chrome.webdriver.WebDriver (session="61f3067eda08f930d6d2fb99a0fba8f5")>.current_url
+2026-12-03 14:18:08,685 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:09,036 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:09,234 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:09,239 ERROR Talento_Tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\deluc\OneDrive\Escritorio\CURSOS\Automation QA\QA\preentrega\tests\test_login.py", line 21, in test_login
+    assert "/inventory.html" in driver.current_url
+AssertionError: assert '/inventory.html' in 'https://www.saucedemo.com/'
+ +  where 'https://www.saucedemo.com/' = <selenium.webdriver.chrome.webdriver.WebDriver (session="2e8520caa083aec3db9ea7c9766365dd")>.current_url
+2026-12-03 14:18:13,661 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:13,973 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:14,166 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:14,174 ERROR Talento_Tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\deluc\OneDrive\Escritorio\CURSOS\Automation QA\QA\preentrega\tests\test_login.py", line 21, in test_login
+    assert "/inventory.html" in driver.current_url
+AssertionError: assert '/inventory.html' in 'https://www.saucedemo.com/'
+ +  where 'https://www.saucedemo.com/' = <selenium.webdriver.chrome.webdriver.WebDriver (session="a15992f3c471d80e719ac4a8458fb05a")>.current_url
+2026-12-03 14:18:18,077 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:19,438 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:19,622 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:19,659 INFO Talento_Tech - Login exitoso
+2026-12-03 14:18:23,001 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:24,329 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:24,518 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:24,521 INFO Talento_Tech - Login exitoso
+2026-12-03 14:18:27,766 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:28,392 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:28,579 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:28,617 INFO Talento_Tech - Login exitoso
+2026-12-03 14:18:31,883 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:32,843 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:33,043 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:33,080 INFO Talento_Tech - Login exitoso
+2026-12-03 14:18:36,332 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:36,906 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:37,067 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:37,083 INFO Talento_Tech - Prueba de mensaje de error valida
+2026-12-03 14:18:40,365 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:40,995 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:41,152 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:41,170 INFO Talento_Tech - Prueba de mensaje de error valida
+2026-12-03 14:18:44,389 INFO Talento_Tech - Inicializando prueba de login
+2026-12-03 14:18:45,413 INFO Talento_Tech - Pagina abierta correctamente
+2026-12-03 14:18:45,559 INFO Talento_Tech - Ingreso de credenciales
+2026-12-03 14:18:45,574 INFO Talento_Tech - Prueba de mensaje de error valida
