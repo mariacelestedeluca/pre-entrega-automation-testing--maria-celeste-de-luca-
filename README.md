@@ -1,4 +1,4 @@
-# Pre-Entrega Automation Testing QA
+# Entrega Proyecto Final Automation Testing QA
 
 ## Propósito del proyecto
 
